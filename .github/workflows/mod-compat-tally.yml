@@ -14,8 +14,12 @@
 # or "spam" drops out.
 #
 # It also runs when compat/rot-mod-compat.json is pushed (a hand edit or the copy at release), so
-# the counts and MODS.md come back right after the hand list is copied over. Its own commit is made
-# with GITHUB_TOKEN, which starts no workflow, so it does not loop.
+# the counts and MODS.md come back right after the hand list is copied over.
+#
+# The default branch only takes changes through a reviewed PR. The repository rule lets deploy keys
+# skip that, and the only deploy key is this tally's (secret ROT_TALLY_DEPLOY_KEY), so the checkout
+# uses it and the push goes over SSH. When that push changes compat/rot-mod-compat.json it starts the
+# push trigger once more. That run finds the counts unchanged and commits nothing, so it does not loop.
 #
 # Note: issue events only run the workflow on the default branch.
 
@@ -56,6 +60,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.repository.default_branch || github.ref_name }}
+          ssh-key: ${{ secrets.ROT_TALLY_DEPLOY_KEY }}
 
       - uses: actions/setup-node@v4
         with:

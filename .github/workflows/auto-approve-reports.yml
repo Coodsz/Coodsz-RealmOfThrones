@@ -7,11 +7,12 @@
 # A label removed with the built in GITHUB_TOKEN does not start other workflows (GitHub's rule
 # against loops), so when anything was approved this workflow runs the tally itself.
 #
-# Like the tally, this file is copied to Coodsz/Coodsz-Coop-and-Friends at release and only runs
-# there; scheduled workflows only run on the default branch. The same file, unchanged, goes to
+# Like the tally, this file is copied at release, unchanged, to Coodsz/Coodsz-Coop-and-Friends,
 # Coodsz/Coodsz-TAOM, Coodsz/Coodsz-AD1259, Coodsz/Coodsz-BurningEmpires and
-# Coodsz/Coodsz-RealmOfThrones too, where mod-compat-tally.yml is that tool's tally
-# (docs/compat-list-publish.md).
+# Coodsz/Coodsz-RealmOfThrones, and runs in each of them (scheduled workflows only run on the default
+# branch). There mod-compat-tally.yml is that tool's tally (the root .github/workflows one here for
+# Coop and Friends, <tool>-compat/.github/workflows/mod-compat-tally.yml for the others). docs/compat-list-publish.md and
+# the docs/*-modlist-publish.md files say what gets copied.
 
 name: Auto approve mod reports
 
@@ -54,3 +55,5 @@ jobs:
       contents: write
       issues: read
     uses: ./.github/workflows/mod-compat-tally.yml
+    # The Realm of Thrones tally pushes with its deploy key secret (docs/rot-modlist-publish.md).
+    secrets: inherit
