@@ -6,9 +6,12 @@ Tools that make hosting and playing Realm of Thrones in Bannerlord Coop easier. 
 - **Coodsz Realm of Thrones Client Launcher** gets your game ready and joins the server.
 - **Realm of Thrones Coop Compat** is the patch that makes Realm of Thrones work in Coop. It comes with both tools.
 
-The tools never contain Realm of Thrones. You get it yourself from [Nexus Mods](https://www.nexusmods.com/mountandblade2bannerlord/mods/2907).
+Download Realm of Thrones separately. The [setup guide](Coodsz-RealmOfThrones-Instructions.txt) links to the mod downloads.
 
-Made for Realm of Thrones 8.1.2 (modules 8.1.8, map 8.1.8.2), Bannerlord 1.4.8 with War Sails and the RoT build of Coop that comes with the tools. Windows only.
+The v0.1.9 tools support two setups on Windows. Everyone needs War Sails and the same game and mod versions as the host.
+
+- **Bannerlord 1.4.8** uses Realm of Thrones 8.1.2 and the RoT build of Coop included with the tools.
+- **Bannerlord 1.5.7** uses Realm of Thrones 8.2 Official (8.2.0.5) or Beta 4 (8.2.0.4) with official Coop 0.1.8.
 
 ## Download
 
