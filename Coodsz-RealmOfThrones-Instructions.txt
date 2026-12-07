@@ -6,13 +6,16 @@ PART 1, players
 
 # Coodsz Realm of Thrones
 
-Tools version **v0.1.0** (Client Launcher and Server Tool) for **Realm of Thrones 8.1.2** (modules 8.1.8, map 8.1.8.2) on Bannerlord **1.4.8** on Steam for Windows. You need the **War Sails** DLC (NavalDLC) too.
+Tools version **v0.1.9** (Client Launcher and Server Tool). Choose the same game and mod as your host. Both setups need **War Sails** on Steam for Windows.
 
-The tools never contain Realm of Thrones. You get it yourself from Nexus Mods (mods/2907).
+* **Bannerlord 1.4.8** uses **Realm of Thrones 8.1.2** (modules 8.1.8, map 8.1.8.2).
+* **Bannerlord 1.5.7** uses **Realm of Thrones 8.2**. Choose Official (8.2.0.5) or Beta 4 (8.2.0.4) to match your host. Install all five folders, including ROT-Wolf.
 
-Everyone needs the same set. That is Realm of Thrones, Realm of Thrones Coop Compat **0.1.0** (it comes with the tools), Harmony, ButterLib and UIExtenderEx from the Steam Workshop, and MCM from Nexus Mods.
+The tools never contain Realm of Thrones. Download the mod separately. You can get 8.2 Official from Mod DB.
 
-The tools carry an unofficial Realm of Thrones build of Coop. It is not the Coop from the Steam Workshop. The host and every player must use this same build, and the tools check it for you.
+Everyone needs the same set. That is Realm of Thrones, Realm of Thrones Coop Compat **0.1.1** (it comes with the tools), Harmony, ButterLib and UIExtenderEx from the Steam Workshop, and MCM from Nexus Mods.
+
+The tools include the Realm of Thrones build of Coop (0.1.8+01846e13). Use that build with Bannerlord 1.4.8. For Bannerlord 1.5.7, everyone needs the same Realm of Thrones 8.2 build, War Sails and official Coop 0.1.8. Use Find Bannerlord to pick the matching game folder and reopen the tool when it asks. Each version keeps its own setups and server campaigns.
 
 The tools carry their own .NET, so you do not need to install anything else for them.
 
@@ -20,8 +23,9 @@ The tools carry their own .NET, so you do not need to install anything else for 
 https://github.com/Coodsz/Coodsz-RealmOfThrones/releases/latest
 
 1. Download the Realm of Thrones tools zip from the link above. It holds both programs, the Client Launcher and the Server Tool. Unzip it before you open anything, and give each Coodsz zip its own folder.
-2. Download Realm of Thrones from Nexus Mods and put its modules in the game's Modules folder.
-https://www.nexusmods.com/mountandblade2bannerlord/mods/2907
+2. Download the matching Realm of Thrones build and put its modules in the game's Modules folder. For 8.2 Official, use Mod DB.
+8.2 Official for Bannerlord 1.5.7: https://www.moddb.com/mods/realm-of-thrones/downloads/realm-of-thrones-82-for-bannerlord-157-plus-warsails
+8.1.2 for Bannerlord 1.4.8: https://www.moddb.com/mods/realm-of-thrones/downloads/rot-812-for-bannerlord-warsails-148
 3. Make sure War Sails is installed in Steam.
 
 # If Windows warns you
@@ -35,7 +39,7 @@ If SmartScreen says "Unknown publisher", choose **More info**, then **Run anyway
 4. On **Play**, click **Check mods**. **Connect** gets Harmony, ButterLib and UIExtenderEx from the Steam Workshop when one is missing. MCM comes from Nexus Mods, so you get that yourself. The Realm of Thrones core is not downloaded for you either.
 5. Pick the same setup as the host. **Plain Realm of Thrones** is the locked setup with only Realm of Thrones and its helper mods. A custom setup adds extra mods, and the host must load the same ones.
 6. **Direct** is the host's IP and UDP port `4200`. **Steam lobby** only works if the host turned on Steam. Use the host's Steam profile name, with Steam running on both PCs.
-7. Click **Connect**. The launcher puts its Realm of Thrones build of Coop into the game's Modules folder as `Modules\Coop`. If you had another Coop there, it asks first, sets it aside in the game folder and puts it back when you close the launcher. Nothing of yours is deleted.
+7. Click **Connect**. The launcher installs the Coop build for your selected Bannerlord version in `Modules\Coop`. If you had another Coop there, it asks first, sets it aside in the game folder and puts it back when you close the launcher. Nothing of yours is deleted.
 8. Keep the launcher open while you play. When Bannerlord closes, close the launcher. It takes its Coop out and puts yours back.
 
 # Your first join takes a long time
@@ -60,6 +64,7 @@ The **Encyclopedia** page opens the Realm of Thrones wiki and the tables of troo
 - Do not click Connect while Bannerlord is open.
 
 # Not finished yet
+- On 8.2 Official, leave **Fief Distribution** on **Balanced** in MCM. The server uses Balanced for fief votes.
 - Sieges are still being tested. In some tests the siege menu showed only **Leave**, with no way to start the assault, and one big battle at Casterly Rock stopped near the end.
 - In a Coop game the White Walker start is not offered in character creation.
 - Enlisting in a lord's party, changing the storyline wars and sending ravens are off in Coop. The game says so when you try.
@@ -72,19 +77,20 @@ PART 2, host
 
 # Coodsz Realm of Thrones Server Tool
 
-Do the player steps first, so Bannerlord has Realm of Thrones and War Sails. The server copies the War Sails files it needs from your own game, so keep the game installed on this PC. The Server Tool is in the same zip as the Client Launcher.
+Follow the Download steps in Part 1 to install the tools, Realm of Thrones and War Sails. Install the listed helper mods on the host PC too. Keep the game and its mods installed on the host PC. The tool uses them to prepare the server. The Server Tool is in the same zip as the Client Launcher.
 
-You also need the Coop dedicated server from the Steam Workshop. Stay subscribed to it. The tool only reads it and never changes it.
+On Bannerlord 1.5.7, download `BannerlordCoop-DedicatedServer-Win64-v0.1.8.7z` from the **Windows dedicated server** section of the [official Coop 0.1.8 release](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/releases/tag/v0.1.8). Extract it into its own folder, such as `C:\CoopServer-RoT`.
+
+On Bannerlord 1.4.8, Prepare server uses the Steam Workshop dedicated server as a base and adds the bundled Realm of Thrones build of Coop. Stay subscribed so the base files are available.
 
 # Do this
 1. Open `Coodsz Realm of Thrones Server Tool.exe` in the Coodsz Realm of Thrones Tools folder.
-2. On **Saves**, if the tool does not find the Coop server by itself, click **Choose Coop server** and pick its folder.
-3. Click **Prepare server**. It builds a server in this folder from the Workshop Coop server, War Sails from your game and the Realm of Thrones build of Coop.
-`C:\RotServer`
+2. On **Saves**, click **Prepare server**.
+3. The first time on 1.5.7, pick the folder you extracted the official Coop 0.1.8 server into. The tool prepares Realm of Thrones in that folder and remembers it. On 1.4.8, it uses the Steam Workshop server and prepares `C:\RotServer`.
 The first time copies a few GB and takes a few minutes. Keep the tool open. It never deletes your campaigns. Run **Prepare server** again after a mod or Coop update.
 4. Type a name and click **New campaign**. The server makes a fresh Realm of Thrones world under that name, so you don't need a single player save. To host a campaign you already have, pick it below instead. If it says Single player copy, click **Name server copy** first. A save without Realm of Thrones does not load.
 5. On the **Dashboard**, click **Start server**. The first time, it shows the Coop server terms. Read them and click **I accept**, or the server will not start.
-6. Windows Firewall will ask whether to allow the server the first time it starts from `C:\RotServer`. Click **Allow** and tick private networks. If you don't, your friends can't join. The prompt may name .NET Host.
+6. Windows Firewall will ask whether to allow the server the first time it starts from your server folder. Click **Allow** and tick private networks. If you don't, your friends can't join. The prompt may name .NET Host.
 7. Wait until the status says **Server online**. The first start of a new campaign builds the world and can take a long time. Do not stop the server then.
 8. Click **Share mod list** (under **More** on the **Mods** page) and send the file to your players. They need it to join.
 9. Give players your IP address with the port forwarded and UDP `4200`. That is the recommended way. **Open the port on my router automatically** and **Allow through firewall** help when friends cannot reach you.
@@ -93,6 +99,8 @@ The first time copies a few GB and takes a few minutes. Keep the tool open. It n
 # Setups
 
 **Plain Realm of Thrones** is the locked setup. It is exactly Realm of Thrones and its helper mods, in a fixed order. To add mods, click **New setup** or **Copy** on the **Mods** page. Every player must load the same extra mods, even interface mods.
+
+In a custom setup, use the arrows beside any mod to move it. Required mods stay on when you move them. Click **Save mods** to keep the order, or **Auto sort** to restore the recommended order. When you share the list, your players get the order you saved. The dedicated server loads its game modules and Coop first and skips CustomBattle and StoryMode.
 
 # While the server runs
 - On the **Dashboard**, **Start server** turns into **Stop server** while the server runs. **Save game** keeps the server up and players connected. **Stop server** and **Restart** save first.
