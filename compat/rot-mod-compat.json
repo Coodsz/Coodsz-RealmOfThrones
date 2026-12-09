@@ -91,6 +91,7 @@
   ],
   "community": [
     { "id": "BetterSmithingContinued", "name": "Better Smithing Continued", "works": 0, "broken": 1, "lastReport": "2026-11-25" },
+    { "id": "CustomizedTroopsROT", "name": "Customized Troops ROT", "works": 1, "broken": 0, "lastReport": "2026-12-08" },
     { "id": "DaysOfFood", "name": "Days of Food", "works": 1, "broken": 0, "lastReport": "2026-11-24" },
     { "id": "HairAddons", "name": "DLX Hair Layers", "works": 1, "broken": 0, "lastReport": "2026-11-24" },
     { "id": "New_Hair", "name": "DLX Hair Layers - Hairstyles by zeroas136977", "works": 1, "broken": 0, "lastReport": "2026-11-24" },

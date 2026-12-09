@@ -111,6 +111,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [TheLandOfSika](https://steamcommunity.com/sharedfiles/filedetails/?id=2875157034) | Broken |  |  | Another big overhaul. It does not work together with Realm of Thrones, and big overhauls do not work in Coop on their own. |
 | [Wheel of Time Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3251984526) | Broken |  |  | Another big overhaul. It does not work together with Realm of Thrones, and big overhauls do not work in Coop on their own. |
 | Better Smithing Continued | Not checked yet | 0 works, 1 broken |  |  |
+| Customized Troops ROT | Not checked yet | 1 works, 0 broken |  |  |
 | Days of Food | Not checked yet | 1 works, 0 broken |  |  |
 | DLX Hair Layers | Not checked yet | 1 works, 0 broken |  |  |
 | DLX Hair Layers - Hairstyles by zeroas136977 | Not checked yet | 1 works, 0 broken |  |  |
@@ -118,4 +119,4 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | NoMoreStuckProjectilesRedux | Not checked yet | 1 works, 0 broken |  |  |
 | Voice Acting Patch (FishAudio) | Not checked yet | 1 works, 0 broken |  |  |
 
-88 mods. List updated 2026-11-15.
+89 mods. List updated 2026-11-15.
