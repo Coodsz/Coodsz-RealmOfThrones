@@ -60,8 +60,8 @@ Use the Realm of Thrones tools and the matching Bannerlord 1.4.8 stack. The Real
 | [Banner Editor](https://www.nexusmods.com/mountandblade2bannerlord/mods/4944) |  |  | On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. Banner looks only. |
 | [Banner Fix](https://www.nexusmods.com/mountandblade2bannerlord/mods/4600) | 1 works, 0 broken<br>last 2026-11-25 | Mod v4.0.0<br>Coop v0.1.8<br>Bannerlord v1.4.8 | On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. Banner looks only. Load it before Raise your Banner. |
 | Blood of the Dragon |  |  | On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. Made for Realm of Thrones. |
-| [Character Reload](https://www.nexusmods.com/mountandblade2bannerlord/mods/2134) | 1 works, 0 broken<br>last 2026-11-24 | Mod e1.4.8.0<br>Coop v0.1.8<br>Bannerlord v1.4.8 | On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. |
-| [Dismemberment Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2875093027) | 1 works, 0 broken<br>last 2026-11-24 | Mod v2.0.8.8<br>Coop v0.1.8<br>Bannerlord v1.4.8 | On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. In normal Coop the host and every player need the same version. |
+| [Character Reload](https://www.nexusmods.com/mountandblade2bannerlord/mods/2134) | 1 works, 0 broken<br>last 2026-11-24 | Coop v0.1.8<br>Bannerlord v1.4.8 | On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. |
+| [Dismemberment Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2875093027) | 1 works, 0 broken<br>last 2026-11-24 | Coop v0.1.8<br>Bannerlord v1.4.8 | On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. In normal Coop the host and every player need the same version. |
 | Fantasy Forge Armour 2 |  |  | On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. Adds items, so the host and every player need the same version. |
 | Homesteads AI Aware |  |  | On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. Needs Homesteads Reloaded and AI Influence. |
 | Homesteads Reloaded |  |  | On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. Changes campaign logic. |
@@ -129,7 +129,7 @@ Use the Realm of Thrones tools and the matching Bannerlord 1.4.8 stack. The Real
 
 | Mod | Players | Played on | Note |
 | --- | --- | --- | --- |
-| Better Smithing Continued | 0 works, 1 broken<br>last 2026-11-25 | Mod v1.4.5.0<br>Coop v0.1.8<br>Bannerlord v1.4.8 |  |
+| Better Smithing Continued | 0 works, 1 broken<br>last 2026-11-25 | Coop v0.1.8<br>Bannerlord v1.4.8 |  |
 | Customized Troops ROT | 1 works, 0 broken<br>last 2026-12-08 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |
 | Days of Food | 1 works, 0 broken<br>last 2026-11-24 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.4.8 |  |
 | DLX Hair Layers | 1 works, 0 broken<br>last 2026-11-24 | Mod v2.0.0<br>Coop v0.1.8<br>Bannerlord v1.4.8 |  |
