@@ -41,7 +41,7 @@
 
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { buildRecords, isVersionText, readRecords, writeRecords } from './compat-records.mjs';
+import { buildRecords, isVersionText, versionToken, readRecords, writeRecords } from './compat-records.mjs';
 
 export const LABEL = 'mod-compat';
 export const IGNORED_LABELS = ['invalid', 'spam', 'pending'];
@@ -325,7 +325,7 @@ export function newestReport(reports) {
   const day = String(newest?.created ?? '').slice(0, 10);
   const played = {};
   for (const [key, value] of [['mod', newest?.version], ['coop', newest?.coop], ['game', newest?.game]]) {
-    const text = String(value ?? '').trim();
+    const text = versionToken(value);
     if (isVersionText(text)) played[key] = text;
   }
   return {
@@ -385,12 +385,13 @@ export function playersText(e) {
   return countsText(e.works, e.broken, e.clientOnly) + day;
 }
 
-/** The Played on cell: the mod, Coop and Bannerlord versions of the newest player report ("played"). */
+/** The Played on cell: the mod, Coop and Bannerlord versions of the newest player report ("played"). Saved values are checked again with the same rule. */
 export function playedText(played) {
   if (!played || typeof played !== 'object') return '';
   return [['Mod', played.mod], ['Coop', played.coop], ['Bannerlord', played.game]]
-    .filter(([, v]) => typeof v === 'string' && v.trim())
-    .map(([label, v]) => `${label} ${mdCell(withV(v.trim())).replace(/_/g, '\\_')}`)
+    .map(([label, v]) => [label, typeof v === 'string' ? versionToken(v) : ''])
+    .filter(([, v]) => isVersionText(v))
+    .map(([label, v]) => `${label} ${mdCell(withV(v))}`)
     .join('<br>');
 }
 

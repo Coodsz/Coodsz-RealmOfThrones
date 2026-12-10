@@ -23,30 +23,35 @@ export const RECORD_THRESHOLD = 3;
 export const SCHEMA_VERSION = 1;
 const ID_PATTERN = /^(?=.{1,64}$)[A-Za-z0-9][A-Za-z0-9._-]*(?: [A-Za-z0-9._-]+)*$/;
 const VERSION_PATTERN = /^[A-Za-z0-9][A-Za-z0-9._+-]{0,39}$/;
-const VERSION_TEXT = /^(?=.{1,40}$)[ve]?\d+\.\d[\p{L}\p{N} _.+()-]*$/iu;
+// One token like v1.2.3-rc.1+build.4, never free text. Bare numbers get 39 characters so the v that
+// withV adds keeps the shown text within 40.
+const VERSION_TEXT = /^(?=[ve]?.{1,39}$)[ve]?\d+(?:\.\d+)+(?:-?(?:alpha|beta|rc|pre|preview|nightly|dev|hotfix|hf|a|b)(?:\.?\d+)?)?(?:\+(?:build\.?)?\d+(?:\.\d+)*)?$/i;
 const STEAM_ID = /7656\d{13}/;
-const DOTTED_QUAD = /^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/;
 
-// A bare IPv4 address: four parts of 0 to 255 that start at 10 or above, or 0.0.0.0. Every other
-// dotted quad (Harmony's 2.4.2.248, 0.1.0.0) stays a version. shortcut: so does an address starting
-// 1 to 9 (8.8.8.8); telling them apart would need the field it came from.
-function isBareAddress(text) {
-  const parts = DOTTED_QUAD.exec(text)?.slice(1).map(Number);
-  if (!parts || parts.some(n => n > 255)) return false;
-  return parts[0] >= 10 || parts.every(n => n === 0);
+// Holds an IPv4 address shape anywhere: four numbers in a row joined by dots, each 0 to 255 read as
+// decimal or, with a leading 0, as octal. Real versions shaped like that (Harmony's 2.4.2.248, v2.0.8.8)
+// are refused too, since a player's address must never show.
+// shortcut: short forms like 192.0.513 still pass, since they look like real versions such as 1.2.
+function isAddressShaped(text) {
+  return (text.match(/\d+(?:\.\d+)*/g) ?? []).some(run => {
+    const octet = p => Number(p) <= 255 || (/^0[0-7]+$/.test(p) && parseInt(p, 8) <= 255);
+    const parts = run.split('.');
+    return parts.some((_, i) => i + 4 <= parts.length && parts.slice(i, i + 4).every(octet));
+  });
 }
 
 /**
- * Whether text a player sent reads like a version: an optional v or e, a number with a dot after it
- * (1.2, v0.1.8, e1.5.2 beta), at most 40 characters, and never a Steam ID or a bare IPv4 address
- * (see isBareAddress for the one kind it lets through). So a name, a one word note or "1 Bob" never
- * shows as a version. Shared with tally-mod-compat.mjs.
+ * Whether text a player sent reads like a version (see VERSION_TEXT), with no Steam ID and no IPv4
+ * address shape. Shared with tally-mod-compat.mjs.
  */
 export function isVersionText(text) {
-  return VERSION_TEXT.test(text) && !STEAM_ID.test(text) && !isBareAddress(text);
+  return typeof text === 'string' && VERSION_TEXT.test(text) && !STEAM_ID.test(text) && !isAddressShaped(text);
 }
 
-// A version in a record: one that reads like a version and fits the record format (no spaces).
+/** Text a player sent, trimmed. A Coop nightly's "v0.1.9 nightly 2026-11-27" becomes the one token v0.1.9-nightly. */
+export const versionToken = text => String(text ?? '').trim().replace(/^(\S+) nightly \d{4}-\d{2}-\d{2}$/i, '$1-nightly');
+
+// A version in a record: one that reads like a version, with the record format kept as a second guard.
 const recordVersion = v => isVersionText(v) && VERSION_PATTERN.test(v);
 const MAX_VERSIONS = 20;
 
@@ -95,11 +100,11 @@ export function buildRecords(mods, reportsByEntry = new Map(), { previous = null
     const record = { Id: m.id, Verdict: verdict };
     const versions = [];
     for (const r of agree) {
-      const v = String(r.version ?? '').trim();
+      const v = versionToken(r.version);
       if (recordVersion(v) && !versions.some(x => x.toLowerCase() === v.toLowerCase())) versions.push(v);
     }
     if (versions.length) record.TestedVersions = versions.slice(0, MAX_VERSIONS);
-    const coop = mostCommon(agree.map(r => String(r.coop ?? '').trim()).filter(recordVersion));
+    const coop = mostCommon(agree.map(r => versionToken(r.coop)).filter(recordVersion));
     if (coop) record.TestedCoopVersion = coop;
     record.Notes = notesFor(works, broken);
     const workshop = String(m.workshop ?? '').trim();
