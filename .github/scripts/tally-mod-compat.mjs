@@ -41,7 +41,7 @@
 
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { buildRecords, readRecords, writeRecords } from './compat-records.mjs';
+import { buildRecords, isVersionText, readRecords, writeRecords } from './compat-records.mjs';
 
 export const LABEL = 'mod-compat';
 export const IGNORED_LABELS = ['invalid', 'spam', 'pending'];
@@ -315,11 +315,6 @@ export function topIds(ids, min = 1, skip = new Set()) {
     .map(c => c.id);
 }
 
-// A version a player typed: kept only when it reads like one (a digit first, after an optional v or
-// e), at most 40 characters, and never a Steam ID, so a name typed in the field never shows.
-const VERSION_TEXT = /^[ve]?\d[\p{L}\p{N} _.+()-]{0,39}$/iu;
-const STEAM_ID = /7656\d{13}/;
-
 /**
  * What the page shows of the newest of these reports: lastReport (its day, YYYY-MM-DD) and played
  * (its mod, Coop and Bannerlord versions, only the ones that read like a version). Each is
@@ -331,7 +326,7 @@ export function newestReport(reports) {
   const played = {};
   for (const [key, value] of [['mod', newest?.version], ['coop', newest?.coop], ['game', newest?.game]]) {
     const text = String(value ?? '').trim();
-    if (VERSION_TEXT.test(text) && !STEAM_ID.test(text)) played[key] = text;
+    if (isVersionText(text)) played[key] = text;
   }
   return {
     lastReport: /^\d{4}-\d{2}-\d{2}$/.test(day) ? day : undefined,
