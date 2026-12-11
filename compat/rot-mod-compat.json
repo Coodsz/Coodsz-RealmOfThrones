@@ -96,6 +96,7 @@
     { "id": "HairAddons", "name": "DLX Hair Layers", "works": 1, "broken": 0, "lastReport": "2026-11-24", "played": {"mod":"v2.0.0","coop":"v0.1.8","game":"v1.4.8"} },
     { "id": "New_Hair", "name": "DLX Hair Layers - Hairstyles by zeroas136977", "works": 1, "broken": 0, "lastReport": "2026-11-24", "played": {"mod":"v1.4.8","coop":"v0.1.8","game":"v1.4.8"} },
     { "id": "HideHelmetToggle", "name": "Hide Helmet Toggle", "works": 1, "broken": 0, "lastReport": "2026-11-24", "played": {"mod":"v1.1.0","coop":"v0.1.8","game":"v1.4.8"} },
+    { "id": "ItemQualityIndicator", "name": "Item Quality Indicator", "works": 1, "broken": 0, "lastReport": "2026-12-10", "played": {"mod":"v0.0.1","coop":"v0.1.8","game":"v1.5.7"} },
     { "id": "NoMoreStuckProjectilesRedux", "name": "NoMoreStuckProjectilesRedux", "works": 1, "broken": 0, "lastReport": "2026-11-25", "played": {"mod":"v1.0.2","coop":"v0.1.8","game":"v1.4.8"} },
     { "id": "VoiceActingPatch", "name": "Voice Acting Patch (FishAudio)", "works": 1, "broken": 0, "lastReport": "2026-11-24", "played": {"mod":"v1.0.0","coop":"v0.1.8","game":"v1.4.8"} }
   ]
