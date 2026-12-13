@@ -90,6 +90,7 @@
     { "id": "", "name": "Wheel of Time Mod", "workshopId": "3251984526", "tag": "broken", "source": "coodsz-notes", "checked": "2026-11-15", "note": "Another big overhaul. It does not work together with Realm of Thrones, and big overhauls do not work in Coop on their own." }
   ],
   "community": [
+    { "id": "RBM", "name": "(RBM) Realistic Battle Mod Bannerlord", "works": 0, "broken": 1, "lastReport": "2026-12-11", "played": {"mod":"v4.8.5","coop":"v0.1.8","game":"v1.5.7"} },
     { "id": "BetterSmithingContinued", "name": "Better Smithing Continued", "works": 0, "broken": 1, "lastReport": "2026-11-25", "played": {"coop":"v0.1.8","game":"v1.4.8"} },
     { "id": "CustomizedTroopsROT", "name": "Customized Troops ROT", "works": 1, "broken": 0, "lastReport": "2026-12-08", "played": {"mod":"v1.0.0","coop":"v0.1.8","game":"v1.5.7"} },
     { "id": "DaysOfFood", "name": "Days of Food", "works": 1, "broken": 0, "lastReport": "2026-11-24", "played": {"mod":"v1.0.0","coop":"v0.1.8","game":"v1.4.8"} },

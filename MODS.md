@@ -24,7 +24,7 @@ Use the Realm of Thrones tools and the matching Bannerlord 1.4.8 stack. The Real
 | [Reported working](#reported-working) | 43 | Reported working in Realm of Thrones singleplayer, not tested in Coop yet. |
 | Risky | 0 | Can work, but it changes campaign logic or battles, or is not tested with Realm of Thrones yet. The note says why. |
 | [Broken](#broken) | 29 | Known to break Realm of Thrones or Coop. Leave it off. |
-| [Not checked yet](#not-checked-yet) | 9 | Players reported it, Coodsz has not checked it. |
+| [Not checked yet](#not-checked-yet) | 10 | Players reported it, Coodsz has not checked it. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
 **Played on** is the mod, Coop and Bannerlord version of the newest report.
@@ -129,6 +129,7 @@ Use the Realm of Thrones tools and the matching Bannerlord 1.4.8 stack. The Real
 
 | Mod | Players | Played on | Note |
 | --- | --- | --- | --- |
+| (RBM) Realistic Battle Mod Bannerlord | 0 works, 1 broken<br>last 2026-12-11 | Mod v4.8.5<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |
 | Better Smithing Continued | 0 works, 1 broken<br>last 2026-11-25 | Coop v0.1.8<br>Bannerlord v1.4.8 |  |
 | Customized Troops ROT | 1 works, 0 broken<br>last 2026-12-08 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |
 | Days of Food | 1 works, 0 broken<br>last 2026-11-24 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.4.8 |  |
@@ -145,4 +146,4 @@ Click **Report** next to a mod on the Mods page of the Coodsz Realm of Thrones C
 and pick Works or Broken. No GitHub account is needed. A report counts here about a day later.
 With a GitHub account you can also use the [report form](https://github.com/Coodsz/Coodsz-RealmOfThrones/issues/new?template=mod-compat.yml).
 
-90 mods. List updated 2026-11-15.
+91 mods. List updated 2026-11-15.
