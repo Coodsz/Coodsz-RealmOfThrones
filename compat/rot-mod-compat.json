@@ -4,7 +4,7 @@
   "rot": "8.1.2",
   "game": "v1.4.8",
   "coop": "v0.1.8",
-  "updated": "2026-11-15",
+  "updated": "2026-12-15",
   "stackNote": "Use the Realm of Thrones tools and the matching Bannerlord 1.4.8 stack. The Realm of Thrones build of Coop v0.1.8 is separate from the official Bannerlord 1.5.7 release.",
   "mods": [
     { "id": "Bannerlord.Harmony", "name": "Harmony", "workshopId": "2859188632", "tag": "safe", "source": "coodsz-notes", "checked": "2026-11-15", "note": "A library mod Realm of Thrones needs. It is part of the core and always loads first." },
@@ -37,7 +37,7 @@
     { "id": "HybridBlocking", "name": "Hybrid Blocking", "workshopId": "", "tag": "reported", "source": "coodsz-notes", "checked": "2026-11-15", "note": "On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. Changes battles." },
     { "id": "ImmersiveBattlefields", "name": "Immersive Battlefields", "workshopId": "", "nexusId": "4633", "tag": "reported", "source": "coodsz-notes", "checked": "2026-11-15", "note": "On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. Battle looks only." },
     { "id": "ImprovedEconomyForAILords", "name": "Improved Economy For AI Lords", "workshopId": "", "nexusId": "8698", "tag": "reported", "source": "coodsz-notes", "checked": "2026-11-15", "note": "On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. Changes campaign logic." },
-    { "id": "ImprovedGarrisons", "name": "Improved Garrisons", "workshopId": "2859265386", "tag": "broken", "source": "coodsz-notes", "checked": "2026-12-15", "note": "Broken. It needs CoopModPatch, which is abandoned and broken. Source: Coodsz, 2026-12-15." },
+    { "id": "ImprovedGarrisons", "name": "Improved Garrisons", "workshopId": "2859265386", "tag": "broken", "source": "coodsz-notes", "checked": "2026-12-15", "note": "Broken. It needs CoopModPatch, which is abandoned and broken. Coodsz, 2026-12-15." },
     { "id": "AllHeroesAreVisibleInBattle", "name": "All Heroes Are Visible In Battle", "workshopId": "", "tag": "reported", "source": "coodsz-notes", "checked": "2026-11-15", "note": "On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet." },
     { "id": "RTSCamera", "name": "RTS Camera", "workshopId": "3747725551", "tag": "reported", "source": "coodsz-notes", "checked": "2026-11-15", "note": "On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. In normal Coop opening its settings in a battle crashes the other player." },
     { "id": "RTSCamera.CommandSystem", "name": "RTS Camera Command System", "workshopId": "3747771970", "tag": "reported", "source": "coodsz-notes", "checked": "2026-11-15", "note": "On a Realm of Thrones singleplayer mod list from the Realm of Thrones Discord (modules 8.1.7). Not tested in Coop yet. Needs RTS Camera." },
