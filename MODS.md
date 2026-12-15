@@ -23,7 +23,7 @@ Use the Realm of Thrones tools and the matching Bannerlord 1.4.8 stack. The Real
 | Loads | 0 | Passed the automatic server load test of the Realm of Thrones server tool. Joining was not tested. |
 | [Reported working](#reported-working) | 42 | Reported working in Realm of Thrones singleplayer, not tested in Coop yet. |
 | Risky | 0 | Can work, but it changes campaign logic or battles, or is not tested with Realm of Thrones yet. The note says why. |
-| [Broken](#broken) | 30 | Known to break Realm of Thrones or Coop. Leave it off. |
+| [Broken](#broken) | 31 | Known to break Realm of Thrones or Coop. Leave it off. |
 | [Not checked yet](#not-checked-yet) | 10 | Players reported it, Coodsz has not checked it. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
@@ -106,6 +106,7 @@ Use the Realm of Thrones tools and the matching Bannerlord 1.4.8 stack. The Real
 | [Calradia Awakens](https://www.nexusmods.com/mountandblade2bannerlord/mods/1169) |  |  | Another big overhaul. It does not work together with Realm of Thrones, and big overhauls do not work in Coop on their own. |
 | [Calradia Expanded Kingdoms](https://www.nexusmods.com/mountandblade2bannerlord/mods/2828) |  |  | Another big overhaul. It does not work together with Realm of Thrones, and big overhauls do not work in Coop on their own. |
 | [Calradia Factions Enhanced (CFE)](https://www.nexusmods.com/mountandblade2bannerlord/mods/3762) |  |  | Another big overhaul. It does not work together with Realm of Thrones, and big overhauls do not work in Coop on their own. |
+| [CoopModPatch](https://steamcommunity.com/sharedfiles/filedetails/?id=3786391685) |  |  | CoopModPatch is abandoned and broken. Improved Garrisons is broken without it. Coodsz, 2026-12-15. |
 | [Empires of Europe 1100](https://steamcommunity.com/sharedfiles/filedetails/?id=2968204274) |  |  | Another big overhaul. It does not work together with Realm of Thrones, and big overhauls do not work in Coop on their own. |
 | [Empires of Europe 1700](https://steamcommunity.com/sharedfiles/filedetails/?id=3231544373) |  |  | Another big overhaul. It does not work together with Realm of Thrones, and big overhauls do not work in Coop on their own. |
 | [Empires of Europe Americas](https://steamcommunity.com/sharedfiles/filedetails/?id=3655976656) |  |  | Another big overhaul. It does not work together with Realm of Thrones, and big overhauls do not work in Coop on their own. |
@@ -146,4 +147,4 @@ Click **Report** next to a mod on the Mods page of the Coodsz Realm of Thrones C
 and pick Works or Broken. No GitHub account is needed. A report counts here about a day later.
 With a GitHub account you can also use the [report form](https://github.com/Coodsz/Coodsz-RealmOfThrones/issues/new?template=mod-compat.yml).
 
-91 mods. List updated 2026-12-15.
+92 mods. List updated 2026-12-15.
